@@ -3,9 +3,13 @@
 <script type="module">
 import '../src/index.js';
 import '../src/pressure-stamp.js';
+import {mountPressScenes} from '../src/press-scenes.js';
+mountPressScenes();
 const pick=s=>document.querySelector(s);
 const assert=(x,m)=>{if(!x)throw Error(m)};
 try{
+ assert(document.querySelectorAll('.press-deck').length===5,'five procedural art layers');
+ const flipInitial=pick('paper-flip .press-deck').toDataURL();
  const stamp=pick('paper-stamp');let message;stamp.addEventListener('paper:stamp',e=>message=e.detail.message);stamp.querySelector('button').click();
  assert(stamp.hasAttribute('data-stamped')&&message==='Saved','stamp');stamp.stamp('<safe>');assert(stamp.querySelector('strong').textContent==='<safe>','text');
  pick('summary').click();assert(pick('details').open,'fold');
@@ -25,6 +29,8 @@ try{
  await new Promise(resolve=>requestAnimationFrame(resolve));
  assert(impression?.power>.24&&impression?.angle<0,'pressure stamp');
  assert(pressure.shadowRoot.querySelector('[role=status]').textContent.includes('Saved'),'pressure announcement');
+ await new Promise(resolve=>setTimeout(resolve,180));
+ assert(pick('paper-flip .press-deck').toDataURL()!==flipInitial,'flip motion changes actual rendered material');
  document.body.dataset.test='passed';
 }catch(e){document.body.dataset.test='failed';document.body.append(e.message);}
 </script>
