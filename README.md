@@ -1,6 +1,6 @@
 # PaperSignal UI
 
-![PaperSignal Press illustrated proof](assets/press.svg)
+![Original sectional illustration of the PaperSignal press](assets/workshop.svg)
 
 **An interface you can almost touch.** Six original, dependency-free Web Components by [Brajesh Kumar](https://github.com/brajesh31-dev). Ink stamps, punched progress, perforated notices and printed receipts make feedback expressive without making navigation wait.
 
