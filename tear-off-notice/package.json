@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/papersignal-ui-tear-off-notice",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/papersignal-ui.git",
+    "directory": "tear-off-notice"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./style.css": "./style.css"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
