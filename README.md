@@ -2,7 +2,9 @@
 
 ![Original sectional illustration of the PaperSignal press](assets/workshop.svg)
 
-**An interface you can almost touch.** Six original, dependency-free Web Components by [Brajesh Kumar](https://github.com/brajesh31-dev). Ink stamps, punched progress, perforated notices and printed receipts make feedback expressive without making navigation wait.
+[![Live demo](https://img.shields.io/badge/Live-demo-166c72)](https://brajesh31-dev.github.io/papersignal-ui/) [![GitHub release v1.3.1](https://img.shields.io/badge/Release-v1.3.1-356449)](https://github.com/brajesh31-dev/papersignal-ui/releases/tag/v1.3.1) [![MIT license](https://img.shields.io/badge/License-MIT-614b75)](LICENSE) [![GitHub Actions](https://img.shields.io/badge/GitHub-Actions-444b55)](https://github.com/brajesh31-dev/papersignal-ui/actions)
+
+**An interface you can almost touch.** Seven original, dependency-free Web Components by [Brajesh Kumar](https://github.com/brajesh31-dev). Ink stamps, punched progress, perforated notices and printed receipts make feedback expressive without making navigation wait.
 
 [Live gallery](https://brajesh31-dev.github.io/papersignal-ui/) · [Docs](docs/README.md) · [Releases](https://github.com/brajesh31-dev/papersignal-ui/releases) · [MIT License](LICENSE) · [LLM index](llms.txt) · [Distribution](docs/DISTRIBUTION.md) · [Verification](docs/VERIFICATION.md)
 
