@@ -1,0 +1,160 @@
+{
+  "schemaVersion": "1.0.0",
+  "readme": "README.md",
+  "modules": [
+    {
+      "kind": "javascript-module",
+      "path": "stamp-toast/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "PaperSignal_stamp_toast",
+          "customElement": true,
+          "tagName": "paper-stamp"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "paper-stamp",
+          "declaration": {
+            "name": "PaperSignal_stamp_toast",
+            "module": "stamp-toast/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "paper-fold/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "PaperSignal_paper_fold",
+          "customElement": true,
+          "tagName": "paper-fold"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "paper-fold",
+          "declaration": {
+            "name": "PaperSignal_paper_fold",
+            "module": "paper-fold/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "punch-progress/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "PaperSignal_punch_progress",
+          "customElement": true,
+          "tagName": "paper-punch"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "paper-punch",
+          "declaration": {
+            "name": "PaperSignal_punch_progress",
+            "module": "punch-progress/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "tear-off-notice/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "PaperSignal_tear_off_notice",
+          "customElement": true,
+          "tagName": "paper-tear"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "paper-tear",
+          "declaration": {
+            "name": "PaperSignal_tear_off_notice",
+            "module": "tear-off-notice/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "flip-status/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "PaperSignal_flip_status",
+          "customElement": true,
+          "tagName": "paper-flip"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "paper-flip",
+          "declaration": {
+            "name": "PaperSignal_flip_status",
+            "module": "flip-status/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "receipt-panel/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "PaperSignal_receipt_panel",
+          "customElement": true,
+          "tagName": "paper-receipt"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "paper-receipt",
+          "declaration": {
+            "name": "PaperSignal_receipt_panel",
+            "module": "receipt-panel/index.js"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "javascript-module",
+      "path": "pressure-stamp/index.js",
+      "declarations": [
+        {
+          "kind": "class",
+          "name": "PaperSignal_pressure_stamp",
+          "customElement": true,
+          "tagName": "paper-pressure-stamp"
+        }
+      ],
+      "exports": [
+        {
+          "kind": "custom-element-definition",
+          "name": "paper-pressure-stamp",
+          "declaration": {
+            "name": "PaperSignal_pressure_stamp",
+            "module": "pressure-stamp/index.js"
+          }
+        }
+      ]
+    }
+  ]
+}
