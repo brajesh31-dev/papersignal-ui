@@ -14,3 +14,6 @@ grep -q 'data-test="passed"' "$tmp/report" || { cat "$tmp/report"; exit 1; }
 grep -q 'class="isolated"' "$tmp/report"
 grep -q 'Back to all components' "$tmp/report"
 echo 'Six interactions, reduced motion and isolated gallery route passed'
+"$chrome" "${flags[@]}" --dump-dom "file://$PWD/tests/isolated.html" >"$tmp/report" 2>"$tmp/errors"
+grep -q 'data-standalone="pass"' "$tmp/report" || { cat "$tmp/report"; exit 1; }
+echo 'Seven isolated routes register exactly one element each'
