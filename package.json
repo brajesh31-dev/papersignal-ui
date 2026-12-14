@@ -1,6 +1,6 @@
 {
   "name": "papersignal-ui",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Paper-and-ink interaction components for the open web",
   "type": "module",
   "private": true,
@@ -11,20 +11,35 @@
     "url": "https://github.com/brajesh31-dev/papersignal-ui.git"
   },
   "exports": {
-    ".": "./src/index.js",
-    "./styles.css": "./src/components.css",
-    "./pressure-stamp": "./src/pressure-stamp.js",
-    "./press-scenes": "./src/press-scenes.js"
+    ".": "./papersignal-ui.js",
+    "./styles.css": "./shared/components.css",
+    "./press-scenes": "./shared/press-scenes.js",
+    "./stamp-toast": "./stamp-toast/index.js",
+    "./paper-fold": "./paper-fold/index.js",
+    "./punch-progress": "./punch-progress/index.js",
+    "./tear-off-notice": "./tear-off-notice/index.js",
+    "./flip-status": "./flip-status/index.js",
+    "./receipt-panel": "./receipt-panel/index.js",
+    "./pressure-stamp": "./pressure-stamp/index.js"
   },
   "files": [
-    "src",
+    "papersignal-ui.js",
+    "shared",
     "docs",
     "assets",
     "LICENSE",
-    "README.md"
+    "README.md",
+    "stamp-toast",
+    "paper-fold",
+    "punch-progress",
+    "tear-off-notice",
+    "flip-status",
+    "receipt-panel",
+    "pressure-stamp"
   ],
   "scripts": {
     "test": "node --test tests/*.test.mjs",
-    "test:browser": "bash tests/browser.sh"
+    "test:browser": "bash tests/browser.sh",
+    "pack:components": "node tools/pack-components.mjs"
   }
 }
