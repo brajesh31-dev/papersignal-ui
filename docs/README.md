@@ -29,3 +29,15 @@ See [Accessibility](ACCESSIBILITY.md) and [Release workflow](RELEASE.md).
 ```
 
 This optional element follows a captured pointer; downward travel and release speed change impression strength, and sideways travel changes the angle. An upward pull cancels. Enter and Space trigger a standard impression. Reduce motion preserves the result without the spring and particles. The component emits `paper:pressure-stamp` with numeric `power` (0.24–1) and `angle` (radians). It does not perform or represent a real persistence operation.
+
+## Press Deck material scenes
+
+The gallery pairs the native controls with original procedural workshop art in `src/press-scenes.js`. Import and call `mountPressScenes(root)` after the five native components are registered to reuse those optional scenes. Native elements still own all values, status, and events.
+
+- Folding jig: pull the layered stock over a lit metal hinge; a partial release returns without opening. Use the native disclosure for keyboard input.
+- Punch press: each native input update changes the actual cutouts and the active brass die.
+- Perforation: the coupon pivots and breaks according to travel or flick speed; release early or cancel to restore it.
+- Letterpress slug: physical axle rotation preserves the same `paper:flip` pressed state.
+- Roller feed: only committed receipt lines extend the stock. The native button still prints or resets.
+
+Rendering sleeps at rest, preserves functional state when offscreen, and snaps under reduced motion. The original CSS-only controls still work without the optional canvas art. No external assets are required.
