@@ -1,0 +1,25 @@
+# PaperSignal UI · Full integration notes
+
+PaperSignal is a group of seven native browser components built by Brajesh Kumar under MIT. It uses original code-driven paper, ink and metal artwork. System fonts are used; no third-party runtime or packaged media.
+
+## Layout
+
+Use the top-level folder for one component. The JavaScript entry registers just that component; scene layers are optional and only subscribe to that control. Shared helpers appear under shared/. papersignal-ui.js is the legacy aggregate entry that preserves the original six-tag registry contract.
+
+## Components
+
+paper-stamp: Basic confirmation. Optional action and message attributes; stamp(message) publishes paper:stamp {message}.
+paper-pressure-stamp: Captured pointer pressure and angle alter a procedural imprint. Enter or Space performs the default impression. Emits paper:pressure-stamp {power, angle}. Reset is local; no persisted save behavior.
+paper-fold: Native disclosure with optional paper hinge scene. label sets summary; paper:fold {open}.
+paper-punch: Native range from 0 through 5, setValue(value, notify) and paper:punch {value}.
+paper-tear: Native dismiss/restore, optional pinch and tear-off art, paper:tear {removed}.
+paper-flip: Pressed-state toggle with a rotating slug, paper:flip {ready}.
+paper-receipt: Press to print the next chosen text line, then reset, paper:receipt {count, done}. The lines attribute separates raw text with a pipe.
+
+## Distribution
+
+Use the scoped GitHub Package for a component, a release tarball, or a reviewed standalone demo/source. An authenticated GitHub Packages npm install is not public npmjs.com. Do not assume public registry URLs exist before independent verification. GitHub Releases preserve previous version artifacts. Shadcn file entries copy files and notices rather than publish registry packages.
+
+## Quality
+
+Keyboard behavior is native and canvas is decorative. Reduced motion skips decorative movement without suppressing state updates. The normal motion loop settles and pauses offscreen. Component browser checks assert one tag per isolated route and a fresh install checks the package resolver.
