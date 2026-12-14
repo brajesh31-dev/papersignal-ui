@@ -4,7 +4,7 @@
 
 **An interface you can almost touch.** Six original, dependency-free Web Components by [Brajesh Kumar](https://github.com/brajesh31-dev). Ink stamps, punched progress, perforated notices and printed receipts make feedback expressive without making navigation wait.
 
-[Live gallery](https://brajesh31-dev.github.io/papersignal-ui/) · [Docs](docs/README.md) · [Releases](https://github.com/brajesh31-dev/papersignal-ui/releases) · [MIT License](LICENSE)
+[Live gallery](https://brajesh31-dev.github.io/papersignal-ui/) · [Docs](docs/README.md) · [Releases](https://github.com/brajesh31-dev/papersignal-ui/releases) · [MIT License](LICENSE) · [LLM index](llms.txt) · [Distribution](docs/DISTRIBUTION.md) · [Verification](docs/VERIFICATION.md)
 
 | Element | Try it |
 |---|---|
