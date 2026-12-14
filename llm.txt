@@ -1,0 +1,3 @@
+# PaperSignal UI
+
+See [llms.txt](llms.txt) for the maintained project and component index.
