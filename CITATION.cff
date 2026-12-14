@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project in a publication, cite the specific release used."
+title: PaperSignal UI
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Brajesh
+repository-code: "https://github.com/brajesh31-dev/papersignal-ui"
+url: "https://brajesh31-dev.github.io/papersignal-ui/"
+license: MIT
