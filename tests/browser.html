@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../src/components.css">
+<paper-stamp></paper-stamp><paper-fold>Details</paper-fold><paper-punch></paper-punch><paper-tear>Notice</paper-tear><paper-flip></paper-flip><paper-receipt lines="One|Two"></paper-receipt>
+<script type="module">
+import '../src/index.js';
+const pick=s=>document.querySelector(s);
+const assert=(x,m)=>{if(!x)throw Error(m)};
+try{
+ const stamp=pick('paper-stamp');let message;stamp.addEventListener('paper:stamp',e=>message=e.detail.message);stamp.querySelector('button').click();
+ assert(stamp.hasAttribute('data-stamped')&&message==='Saved','stamp');stamp.stamp('<safe>');assert(stamp.querySelector('strong').textContent==='<safe>','text');
+ pick('summary').click();assert(pick('details').open,'fold');
+ pick('paper-punch').setValue(50);assert(document.querySelectorAll('[data-punched]').length===5,'punch');
+ pick('paper-tear button').click();assert(pick('paper-tear').hasAttribute('data-torn'),'tear');
+ pick('paper-tear button').click();assert(!pick('paper-tear').hasAttribute('data-torn'),'restore');
+ pick('paper-flip button').click();assert(pick('paper-flip button').getAttribute('aria-pressed')==='true','flip');
+ const btn=pick('paper-receipt button');btn.click();btn.click();assert(document.querySelectorAll('ol li').length===2,'print');btn.click();assert(!pick('ol').children.length,'reset');
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)assert(getComputedStyle(stamp.querySelector('strong')).animationName==='none','reduced motion');
+ document.body.dataset.test='passed';
+}catch(e){document.body.dataset.test='failed';document.body.append(e.message);}
+</script>
