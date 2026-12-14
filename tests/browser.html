@@ -1,9 +1,9 @@
-<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../src/components.css">
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../shared/components.css">
 <paper-stamp></paper-stamp><paper-pressure-stamp></paper-pressure-stamp><paper-fold>Details</paper-fold><paper-punch></paper-punch><paper-tear>Notice</paper-tear><paper-flip></paper-flip><paper-receipt lines="One|Two"></paper-receipt>
 <script type="module">
-import '../src/index.js';
-import '../src/pressure-stamp.js';
-import {mountPressScenes} from '../src/press-scenes.js';
+import '../papersignal-ui.js';
+import '../pressure-stamp/index.js';
+import {mountPressScenes} from '../shared/press-scenes.js';
 mountPressScenes();
 const pick=s=>document.querySelector(s);
 const assert=(x,m)=>{if(!x)throw Error(m)};
