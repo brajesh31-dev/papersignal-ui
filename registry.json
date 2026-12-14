@@ -1,0 +1,276 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "papersignal-ui",
+  "homepage": "https://brajesh31-dev.github.io/papersignal-ui/",
+  "items": [
+    {
+      "name": "stamp-toast",
+      "type": "registry:file",
+      "title": "Stamp Toast",
+      "files": [
+        {
+          "path": "stamp-toast/index.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/stamp-toast/index.js"
+        },
+        {
+          "path": "stamp-toast/style.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/stamp-toast/style.css"
+        },
+        {
+          "path": "shared/components.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/components.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/LICENSE"
+        },
+        {
+          "path": "shared/base.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/base.js"
+        }
+      ]
+    },
+    {
+      "name": "paper-fold",
+      "type": "registry:file",
+      "title": "Paper Fold",
+      "files": [
+        {
+          "path": "paper-fold/index.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/paper-fold/index.js"
+        },
+        {
+          "path": "paper-fold/style.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/paper-fold/style.css"
+        },
+        {
+          "path": "shared/components.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/components.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/LICENSE"
+        },
+        {
+          "path": "shared/base.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/base.js"
+        },
+        {
+          "path": "paper-fold/material.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/paper-fold/material.js"
+        },
+        {
+          "path": "shared/press-art.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/press-art.js"
+        }
+      ]
+    },
+    {
+      "name": "punch-progress",
+      "type": "registry:file",
+      "title": "Punch Progress",
+      "files": [
+        {
+          "path": "punch-progress/index.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/punch-progress/index.js"
+        },
+        {
+          "path": "punch-progress/style.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/punch-progress/style.css"
+        },
+        {
+          "path": "shared/components.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/components.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/LICENSE"
+        },
+        {
+          "path": "shared/base.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/base.js"
+        },
+        {
+          "path": "punch-progress/material.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/punch-progress/material.js"
+        },
+        {
+          "path": "shared/press-art.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/press-art.js"
+        }
+      ]
+    },
+    {
+      "name": "tear-off-notice",
+      "type": "registry:file",
+      "title": "Tear Off Notice",
+      "files": [
+        {
+          "path": "tear-off-notice/index.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/tear-off-notice/index.js"
+        },
+        {
+          "path": "tear-off-notice/style.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/tear-off-notice/style.css"
+        },
+        {
+          "path": "shared/components.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/components.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/LICENSE"
+        },
+        {
+          "path": "shared/base.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/base.js"
+        },
+        {
+          "path": "tear-off-notice/material.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/tear-off-notice/material.js"
+        },
+        {
+          "path": "shared/press-art.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/press-art.js"
+        }
+      ]
+    },
+    {
+      "name": "flip-status",
+      "type": "registry:file",
+      "title": "Flip Status",
+      "files": [
+        {
+          "path": "flip-status/index.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/flip-status/index.js"
+        },
+        {
+          "path": "flip-status/style.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/flip-status/style.css"
+        },
+        {
+          "path": "shared/components.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/components.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/LICENSE"
+        },
+        {
+          "path": "shared/base.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/base.js"
+        },
+        {
+          "path": "flip-status/material.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/flip-status/material.js"
+        },
+        {
+          "path": "shared/press-art.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/press-art.js"
+        }
+      ]
+    },
+    {
+      "name": "receipt-panel",
+      "type": "registry:file",
+      "title": "Receipt Panel",
+      "files": [
+        {
+          "path": "receipt-panel/index.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/receipt-panel/index.js"
+        },
+        {
+          "path": "receipt-panel/style.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/receipt-panel/style.css"
+        },
+        {
+          "path": "shared/components.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/components.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/LICENSE"
+        },
+        {
+          "path": "shared/base.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/base.js"
+        },
+        {
+          "path": "receipt-panel/material.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/receipt-panel/material.js"
+        },
+        {
+          "path": "shared/press-art.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/press-art.js"
+        }
+      ]
+    },
+    {
+      "name": "pressure-stamp",
+      "type": "registry:file",
+      "title": "Pressure Stamp",
+      "files": [
+        {
+          "path": "pressure-stamp/index.js",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/pressure-stamp/index.js"
+        },
+        {
+          "path": "pressure-stamp/style.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/pressure-stamp/style.css"
+        },
+        {
+          "path": "shared/components.css",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/shared/components.css"
+        },
+        {
+          "path": "LICENSE",
+          "type": "registry:file",
+          "target": "~/public/papersignal-ui/LICENSE"
+        }
+      ]
+    }
+  ]
+}
