@@ -15,13 +15,33 @@
 | `paper-flip` | [Flip Status](https://brajesh31-dev.github.io/papersignal-ui/?component=flip#flip) |
 | `paper-receipt` | [Receipt Panel](https://brajesh31-dev.github.io/papersignal-ui/?component=receipt#receipt) |
 
+## Standalone component packages
+
+Configure `@brajesh31-dev` to use the authenticated GitHub npm registry. This command installs the Pressure Stamp package only:
+
+```sh
+npm install @brajesh31-dev/papersignal-ui-pressure-stamp@1.0.0 --registry=https://npm.pkg.github.com
+```
+
+| Folder | Separate scoped npm package |
+| --- | --- |
+| [Stamp Toast](stamp-toast/) | `@brajesh31-dev/papersignal-ui-stamp-toast` |
+| [Pressure Stamp](pressure-stamp/) | `@brajesh31-dev/papersignal-ui-pressure-stamp` |
+| [Paper Fold](paper-fold/) | `@brajesh31-dev/papersignal-ui-paper-fold` |
+| [Punch Progress](punch-progress/) | `@brajesh31-dev/papersignal-ui-punch-progress` |
+| [Tear-Off Notice](tear-off-notice/) | `@brajesh31-dev/papersignal-ui-tear-off-notice` |
+| [Flip Status](flip-status/) | `@brajesh31-dev/papersignal-ui-flip-status` |
+| [Receipt Panel](receipt-panel/) | `@brajesh31-dev/papersignal-ui-receipt-panel` |
+
+Each package ships an isolated module and stylesheet. The umbrella package remains compatible for consumers that want the collection. GitHub Packages is not public npmjs.com.
+
 ## Use it
 
-Place the release archive’s `src/` folder beside your page and serve it over HTTP:
+Serve the verified browser archive over HTTP. Each top-level component directory includes its own demo, install command, and entry.
 
 ```html
-<link rel="stylesheet" href="./src/components.css">
-<script type="module" src="./src/index.js"></script>
+<link rel="stylesheet" href="./shared/components.css">
+<script type="module" src="./papersignal-ui.js"></script>
 <paper-stamp action="Save draft" message="Saved"></paper-stamp>
 ```
 
