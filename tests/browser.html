@@ -1,7 +1,8 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="../src/components.css">
-<paper-stamp></paper-stamp><paper-fold>Details</paper-fold><paper-punch></paper-punch><paper-tear>Notice</paper-tear><paper-flip></paper-flip><paper-receipt lines="One|Two"></paper-receipt>
+<paper-stamp></paper-stamp><paper-pressure-stamp></paper-pressure-stamp><paper-fold>Details</paper-fold><paper-punch></paper-punch><paper-tear>Notice</paper-tear><paper-flip></paper-flip><paper-receipt lines="One|Two"></paper-receipt>
 <script type="module">
 import '../src/index.js';
+import '../src/pressure-stamp.js';
 const pick=s=>document.querySelector(s);
 const assert=(x,m)=>{if(!x)throw Error(m)};
 try{
@@ -14,6 +15,16 @@ try{
  pick('paper-flip button').click();assert(pick('paper-flip button').getAttribute('aria-pressed')==='true','flip');
  const btn=pick('paper-receipt button');btn.click();btn.click();assert(document.querySelectorAll('ol li').length===2,'print');btn.click();assert(!pick('ol').children.length,'reset');
  if(matchMedia('(prefers-reduced-motion: reduce)').matches)assert(getComputedStyle(stamp.querySelector('strong')).animationName==='none','reduced motion');
+ const pressure=pick('paper-pressure-stamp');
+ const pressureButton=pressure.shadowRoot.querySelector('button');
+ pressure.shadowRoot.querySelector('input').click();
+ pressure.shadowRoot.querySelector('input').checked=true;
+ let impression;
+ pressure.addEventListener('paper:pressure-stamp',e=>{impression=e.detail;},{once:true});
+ pressureButton.click();
+ await new Promise(resolve=>requestAnimationFrame(resolve));
+ assert(impression?.power>.24&&impression?.angle<0,'pressure stamp');
+ assert(pressure.shadowRoot.querySelector('[role=status]').textContent.includes('Saved'),'pressure announcement');
  document.body.dataset.test='passed';
 }catch(e){document.body.dataset.test='failed';document.body.append(e.message);}
 </script>
