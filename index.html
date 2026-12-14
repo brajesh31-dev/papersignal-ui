@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PaperSignal UI • An interface you can almost touch</title><meta name="description" content="Six native web components inspired by paper, ink, and the printing press."><link rel="icon" href="./assets/press.svg"><link rel="stylesheet" href="./src/components.css"><link rel="stylesheet" href="./gallery.css"><script type="module" src="./src/index.js"></script><script type="module" src="./src/pressure-stamp.js"></script></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PaperSignal UI • An interface you can almost touch</title><meta name="description" content="Six native web components inspired by paper, ink, and the printing press."><link rel="icon" href="./assets/press.svg"><link rel="stylesheet" href="./shared/components.css"><link rel="stylesheet" href="./gallery.css"><script type="module" src="./papersignal-ui.js"></script><script type="module" src="./pressure-stamp/index.js"></script></head><body>
 <header class="mast"><a href="./" aria-label="PaperSignal UI home"><span aria-hidden="true">✳</span> PaperSignal UI</a><a href="https://github.com/brajesh31-dev/papersignal-ui">Source on GitHub</a></header>
 <main id="main"><section class="hero"><div><p class="eyebrow">BRAJESH KUMAR / WORKING PRESS</p><h1>Motion,<br>in <em>ink.</em></h1><p class="lead">Fold stock over a hinge, punch a dispatch rail, pull a perforated note, or feed paper through a working press. Every control has a keyboard equivalent.</p><a class="jump" href="#specimens">Operate the press</a></div><figure><img src="./assets/workshop.svg" alt="Sectional illustration of the cast-iron press, ink roller, and paper bed"></figure></section>
 <section id="specimens" aria-labelledby="heading"><div class="section-head"><div><p class="eyebrow">PRESS FLOOR / INTERACTIVE TOOLS</p><h2 id="heading">The press floor.</h2></div><p>Each control works with a mouse, touch, or keyboard. Your system’s reduced-motion setting is respected.</p></div>
@@ -12,7 +12,7 @@
 </div></section></main>
 <footer><span>PaperSignal UI · Brajesh Kumar</span><span>MIT · Native Web Components</span></footer>
 <script type="module">
-import { mountPressScenes } from './src/press-scenes.js';
+import { mountPressScenes } from './shared/press-scenes.js';
 await Promise.all(['fold','punch','tear','flip','receipt'].map(name=>customElements.whenDefined('paper-'+name)));
 mountPressScenes();
 const key=new URLSearchParams(location.search).get('component');
