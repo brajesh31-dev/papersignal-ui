@@ -24,7 +24,7 @@ See [Accessibility](ACCESSIBILITY.md) and [Release workflow](RELEASE.md).
 ## Pressure Stamp
 
 ```html
-<script type="module" src="./src/pressure-stamp.js"></script>
+<script type="module" src="./pressure-stamp/index.js"></script>
 <paper-pressure-stamp></paper-pressure-stamp>
 ```
 
@@ -32,7 +32,7 @@ This optional element follows a captured pointer; downward travel and release sp
 
 ## Press Deck material scenes
 
-The gallery pairs the native controls with original procedural workshop art in `src/press-scenes.js`. Import and call `mountPressScenes(root)` after the five native components are registered to reuse those optional scenes. Native elements still own all values, status, and events.
+The gallery pairs the native controls with original procedural workshop art in `shared/press-scenes.js`. Import and call `mountPressScenes(root)` after the five native components are registered to reuse those optional scenes. Native elements still own all values, status, and events.
 
 - Folding jig: pull the layered stock over a lit metal hinge; a partial release returns without opening. Use the native disclosure for keyboard input.
 - Punch press: each native input update changes the actual cutouts and the active brass die.
