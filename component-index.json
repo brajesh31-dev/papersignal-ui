@@ -1,0 +1,32 @@
+{
+  "components": [
+    {
+      "slug": "stamp-toast",
+      "tag": "paper-stamp"
+    },
+    {
+      "slug": "paper-fold",
+      "tag": "paper-fold"
+    },
+    {
+      "slug": "punch-progress",
+      "tag": "paper-punch"
+    },
+    {
+      "slug": "tear-off-notice",
+      "tag": "paper-tear"
+    },
+    {
+      "slug": "flip-status",
+      "tag": "paper-flip"
+    },
+    {
+      "slug": "receipt-panel",
+      "tag": "paper-receipt"
+    },
+    {
+      "slug": "pressure-stamp",
+      "tag": "paper-pressure-stamp"
+    }
+  ]
+}
