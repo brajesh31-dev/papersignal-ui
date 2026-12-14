@@ -1,13 +1,29 @@
 {
   "name": "papersignal-ui",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Paper-and-ink interaction components for the open web",
   "type": "module",
   "private": true,
   "author": "Brajesh Kumar",
   "license": "MIT",
-  "repository": {"type":"git","url":"https://github.com/brajesh31-dev/papersignal-ui.git"},
-  "exports": {".":"./src/index.js","./styles.css":"./src/components.css"},
-  "files": ["src","docs","assets","LICENSE","README.md"],
-  "scripts": {"test":"node --test tests/*.test.mjs","test:browser":"bash tests/browser.sh"}
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/papersignal-ui.git"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./styles.css": "./src/components.css",
+    "./pressure-stamp": "./src/pressure-stamp.js"
+  },
+  "files": [
+    "src",
+    "docs",
+    "assets",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "bash tests/browser.sh"
+  }
 }
