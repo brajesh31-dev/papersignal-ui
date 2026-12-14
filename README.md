@@ -8,7 +8,7 @@
 
 | Element | Try it |
 |---|---|
-| `paper-stamp` | [Stamp Toast](https://brajesh31-dev.github.io/papersignal-ui/?component=stamp#stamp) |
+| `paper-pressure-stamp` and `paper-stamp` | [Pressure Stamp and Stamp Toast](https://brajesh31-dev.github.io/papersignal-ui/?component=stamp#stamp) |
 | `paper-fold` | [Paper Fold](https://brajesh31-dev.github.io/papersignal-ui/?component=fold#fold) |
 | `paper-punch` | [Punch Progress](https://brajesh31-dev.github.io/papersignal-ui/?component=punch#punch) |
 | `paper-tear` | [Tear-Off Notice](https://brajesh31-dev.github.io/papersignal-ui/?component=tear#tear) |
