@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+
+- Moved all components into top-level folders with isolated demos and separate scoped packages. Kept the umbrella API and generated legacy Pages paths.
+
 ## 1.2.0
 
 - Added an original tactile press floor: folding jig, mechanical punch, perforation, letterpress axle, and roller-fed receipts. Gesture layers are optional and native behavior remains intact.
