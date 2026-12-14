@@ -1,6 +1,6 @@
 {
   "name": "papersignal-ui",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Paper-and-ink interaction components for the open web",
   "type": "module",
   "private": true,
@@ -13,7 +13,8 @@
   "exports": {
     ".": "./src/index.js",
     "./styles.css": "./src/components.css",
-    "./pressure-stamp": "./src/pressure-stamp.js"
+    "./pressure-stamp": "./src/pressure-stamp.js",
+    "./press-scenes": "./src/press-scenes.js"
   },
   "files": [
     "src",
