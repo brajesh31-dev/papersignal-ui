@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 530" role="img" aria-labelledby="title"><title id="title">Original sectional illustration of the PaperSignal cast-iron press, paper bed, ink roller and registration rails</title>
+<defs>
+<linearGradient id="bench" x2="0" y2="1"><stop stop-color="#51704e"/><stop offset="1" stop-color="#263f31"/></linearGradient>
+<linearGradient id="enamel" x2=".85" y2="1"><stop stop-color="#a1aa85"/><stop offset=".17" stop-color="#6b815d"/><stop offset=".47" stop-color="#405e48"/><stop offset=".8" stop-color="#365141"/><stop offset="1" stop-color="#1b332a"/></linearGradient>
+<linearGradient id="edge" x2="0" y2="1"><stop stop-color="#9aac7e"/><stop offset=".36" stop-color="#617155"/><stop offset=".62" stop-color="#3a503b"/><stop offset="1" stop-color="#172b22"/></linearGradient>
+<linearGradient id="gold" x2=".32" y2="1"><stop stop-color="#f4db91"/><stop offset=".24" stop-color="#bd9755"/><stop offset=".43" stop-color="#876536"/><stop offset=".65" stop-color="#deb96c"/><stop offset="1" stop-color="#513b26"/></linearGradient>
+<linearGradient id="stock" x2=".7" y2="1"><stop stop-color="#fff5d5"/><stop offset=".62" stop-color="#e5ce93"/><stop offset="1" stop-color="#be9d66"/></linearGradient>
+<linearGradient id="rubber" x2="0" y2="1"><stop stop-color="#687467"/><stop offset=".26" stop-color="#2e4337"/><stop offset=".42" stop-color="#182823"/><stop offset=".86" stop-color="#1c2e24"/><stop offset="1" stop-color="#415649"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f5dc973f"/><stop offset="1" stop-color="#e6daac00"/></radialGradient>
+<filter id="fiber"><feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" seed="9" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".23"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+<filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+<pattern id="ticks" width="15" height="19" patternUnits="userSpaceOnUse"><path d="M1 0V9M8 0V4" stroke="#e8dbad" stroke-opacity=".52"/></pattern>
+</defs>
+<rect x="6" y="8" width="688" height="514" rx="22" fill="url(#bench)" stroke="#869771" stroke-width="2"/>
+<rect x="10" y="12" width="680" height="506" rx="20" fill="url(#halo)"/>
+<path fill="none" stroke="#b4c297" stroke-opacity=".56" stroke-dasharray="2 9" d="M34 39H666V488H34Z"/>
+<path d="M140 441L405 493 621 398 352 335Z" fill="#0a1b14" opacity=".85" filter="url(#shadow)"/>
+<path d="M106 399L354 315 613 385 364 476Z" fill="url(#edge)" stroke="#152b23" stroke-width="3"/>
+<path d="M106 399v20l258 81v-24zM613 385v20l-249 95v-24z" fill="#243e31" stroke="#101f18" stroke-width="2"/>
+<path d="M135 393L354 323 588 385 364 464Z" fill="#607854" stroke="#b4be94" stroke-width="2"/>
+<path d="M153 393l204-62 206 57-199 70z" fill="#a5a27b" stroke="#354839" stroke-width="3"/>
+<path d="M155 393l199 55 199-58-198-53z" fill="url(#gold)" opacity=".58"/>
+<g opacity=".55"><path d="M169 390l189 53m-155-65l190 56m-152-68l192 57m-151-70l189 57m-154-67l192 54" stroke="#554b33"/><path d="M186 407l212-62m-172 75l211-65m-168 77l209-65m-167 78l211-65" stroke="#a79767"/></g>
+<path d="M191 401l172 46 141-49-174-47-139 44z" fill="#3d4430" opacity=".57"/>
+<path d="M185 393l171 49 148-50-171-47z" fill="url(#stock)" stroke="#866943" stroke-width="1.5"/>
+<path d="M202 392l136-42 147 42-130 43z" fill="url(#stock)" filter="url(#fiber)"/>
+<path d="M222 393l132 36 113-36m-216-6l117 32m-111-35l117 32" fill="none" stroke="#7a664b" opacity=".51"/>
+<path d="M291 384l62-19 56 17-60 21z" fill="#405f46" opacity=".86"/>
+<path d="M299 384l54-16 47 14-51 17z" fill="none" stroke="#d5d8ae" opacity=".8"/>
+<path d="M201 188l-31 13v177l31 9 31-10V195zM490 171l-30 12v171l30 11 32-12V179z" fill="url(#enamel)" stroke="#20382c" stroke-width="3"/>
+<path d="M174 208l24 6v168m267-191l23 7v160" stroke="#a7b087" fill="none" stroke-width="3"/>
+<path d="M199 220l29-10m-28 151l28-10m263-142l28-10m-28 135l28-10" stroke="#284638" stroke-width="6"/>
+<path d="M163 185l167-67 202 47-175 73z" fill="url(#enamel)" stroke="#1d392c" stroke-width="3"/>
+<path d="M163 185v25l194 53v-25zM357 238v25l175-73v-25z" fill="url(#edge)" stroke="#203b2b" stroke-width="2"/>
+<path d="M191 183l139-54 170 38-145 59z" fill="#869374" opacity=".7" stroke="#c2c49d" stroke-width="2"/>
+<path d="M220 181l110-41 143 31-116 47z" fill="url(#enamel)" stroke="#32503a"/>
+<ellipse cx="349" cy="176" rx="38" ry="15" fill="#263d32" stroke="#96a880" stroke-width="2"/><ellipse cx="349" cy="171" rx="30" ry="10" fill="url(#gold)" stroke="#6f5839"/>
+<path d="M337 112h24v61q-12 9-24 0z" fill="url(#gold)" stroke="#6c5738"/>
+<path d="M337 123l24-5m-24 12l24-5m-24 12l24-5m-24 12l24-5m-24 12l24-5m-24 12l24-5m-24 12l24-5" stroke="#5b4f30" stroke-width="2.5"/>
+<path d="M351 115l115-52" stroke="#58442c" stroke-width="14" stroke-linecap="round"/><path d="M351 112l115-52" stroke="url(#gold)" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="474" cy="58" rx="21" ry="12" fill="#30392a" stroke="#b29862" stroke-width="2"/><ellipse cx="470" cy="54" rx="13" ry="5" fill="#b0ac74" opacity=".37"/>
+<path d="M221 277l132-48 118 30-129 49z" fill="url(#gold)" stroke="#644b30" stroke-width="2"/>
+<path d="M221 277v18l121 35v-22zM342 308v22l129-52v-19z" fill="url(#edge)" stroke="#20372d" stroke-width="2"/>
+<path d="M231 330l191 51" stroke="#101d16" stroke-width="34" opacity=".65" filter="url(#shadow)"/>
+<path d="M211 305l202 58v30l-202-58z" fill="url(#rubber)" stroke="#10241d" stroke-width="2"/>
+<ellipse cx="212" cy="321" rx="13" ry="16" fill="url(#gold)" stroke="#3a412d"/>
+<ellipse cx="415" cy="378" rx="16" ry="17" fill="url(#gold)" stroke="#6d5a35"/><ellipse cx="415" cy="378" rx="7" ry="8" fill="#294636"/>
+<path d="M221 311l176 51m-174-44l168 47" stroke="#84917a" stroke-opacity=".47"/>
+<path d="M80 271h73l43 41m379-62h-55l-50 26m96 171h-61l-44-28" fill="none" stroke="#e3dbad" stroke-opacity=".8" stroke-dasharray="4 4"/>
+<g font-family="monospace" font-size="11" font-weight="700" fill="#f4e8bd"><text x="51" y="257">01 / INK ROLLER</text><text x="566" y="235">02 / PLATEN</text><text x="555" y="465">03 / STOCK BED</text><text x="47" y="66">PAPERSIGNAL PRESS · SECTION 06</text></g>
+<rect x="48" y="82" width="604" height="17" fill="url(#ticks)"/><rect x="47" y="477" width="75" height="17" fill="url(#ticks)"/>
+</svg>
