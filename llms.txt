@@ -1,0 +1,16 @@
+# PaperSignal UI
+
+> Native Web Components for paper-and-ink interactions. Brajesh Kumar, MIT.
+
+- [Live gallery](https://brajesh31-dev.github.io/papersignal-ui/)
+- [Integration and API](https://github.com/brajesh31-dev/papersignal-ui/blob/main/docs/README.md)
+- [Accessibility](https://github.com/brajesh31-dev/papersignal-ui/blob/main/docs/ACCESSIBILITY.md)
+- [Distribution](https://github.com/brajesh31-dev/papersignal-ui/blob/main/docs/DISTRIBUTION.md)
+- [Verification](https://github.com/brajesh31-dev/papersignal-ui/blob/main/docs/VERIFICATION.md)
+- [Pressure Stamp](https://brajesh31-dev.github.io/papersignal-ui/pressure-stamp/)
+- [Paper Fold](https://brajesh31-dev.github.io/papersignal-ui/paper-fold/)
+- [Punch Progress](https://brajesh31-dev.github.io/papersignal-ui/punch-progress/)
+- [Tear-Off Notice](https://brajesh31-dev.github.io/papersignal-ui/tear-off-notice/)
+- [Flip Status](https://brajesh31-dev.github.io/papersignal-ui/flip-status/)
+- [Receipt Panel](https://brajesh31-dev.github.io/papersignal-ui/receipt-panel/)
+- [Basic Stamp Toast](https://brajesh31-dev.github.io/papersignal-ui/stamp-toast/)
