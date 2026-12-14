@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1
+
+- Added a standalone file registry, contributor/support/citation policies, machine-readable component and LLM indexes, a declarative gallery entry, and repository contract tests.
+
 ## 1.3.0
 
 - Moved all components into top-level folders with isolated demos and separate scoped packages. Kept the umbrella API and generated legacy Pages paths.
