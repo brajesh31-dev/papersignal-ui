@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/papersignal-ui-receipt-panel",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/papersignal-ui.git",
+    "directory": "receipt-panel"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./style.css": "./style.css"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
