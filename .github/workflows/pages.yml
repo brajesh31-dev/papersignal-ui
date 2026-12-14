@@ -34,7 +34,7 @@ jobs:
           node tools/registry.mjs site
           printf '{"commit":"%s"}\n' "$GITHUB_SHA" > site/version.json
       - if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
   deploy:
