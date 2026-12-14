@@ -20,10 +20,17 @@ jobs:
       - run: npm test
       - run: CHROME="$(command -v google-chrome)" npm run test:browser
       - run: npm pack --dry-run
+      - run: npm run pack:components
       - if: github.event_name != 'pull_request'
         run: |
           mkdir site
-          cp -r index.html gallery.css src assets .nojekyll site/
+          cp -r index.html gallery.css papersignal-ui.js shared assets .nojekyll site/
+          cp -r stamp-toast pressure-stamp paper-fold punch-progress tear-off-notice flip-status receipt-panel site/
+          mkdir -p site/src
+          printf 'export * from "../papersignal-ui.js";\n' > site/src/index.js
+          printf 'export * from "../pressure-stamp/index.js";\n' > site/src/pressure-stamp.js
+          printf 'export * from "../shared/press-scenes.js";\n' > site/src/press-scenes.js
+          printf '@import "../shared/components.css";\n' > site/src/components.css
           printf '{"commit":"%s"}\n' "$GITHUB_SHA" > site/version.json
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4
