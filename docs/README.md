@@ -20,3 +20,12 @@ document.querySelector('paper-punch').addEventListener('paper:punch', ({detail})
 Custom text is assigned through textContent, not interpreted as HTML. No network or storage APIs are used by the components. The isolated routes are gallery views rendered with the same shipped module.
 
 See [Accessibility](ACCESSIBILITY.md) and [Release workflow](RELEASE.md).
+
+## Pressure Stamp
+
+```html
+<script type="module" src="./src/pressure-stamp.js"></script>
+<paper-pressure-stamp></paper-pressure-stamp>
+```
+
+This optional element follows a captured pointer; downward travel and release speed change impression strength, and sideways travel changes the angle. An upward pull cancels. Enter and Space trigger a standard impression. Reduce motion preserves the result without the spring and particles. The component emits `paper:pressure-stamp` with numeric `power` (0.24–1) and `angle` (radians). It does not perform or represent a real persistence operation.
