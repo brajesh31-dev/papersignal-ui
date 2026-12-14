@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {dragOutcome,springStep} from '../src/press-scenes.js';
+import {dragOutcome,springStep} from '../shared/press-scenes.js';
 test('a short slow release cancels while a sustained pull or meaningful flick commits',()=>{
  assert.equal(dragOutcome(8,.2,30),false);assert.equal(dragOutcome(27,.3,30),false);
  assert.equal(dragOutcome(30,.2,30),true);assert.equal(dragOutcome(21,.8,30),true);
