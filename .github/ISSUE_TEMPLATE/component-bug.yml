@@ -1,0 +1,28 @@
+name: Component, gallery, or installation bug
+description: Report a PaperSignal UI issue others can reproduce
+title: "[Bug]: "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Component, version, and install channel
+      description: Include a gallery URL, tag or commit, and whether you used source files, an archive, or GitHub Packages.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps, expected behavior, and actual behavior
+      description: A small standalone HTML example is helpful. Exclude tokens and personal data.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser, platform, input method, and motion setting
+      placeholder: Chromium on Android, touch, reduced motion on
+  - type: textarea
+    id: state
+    attributes:
+      label: Committed state or accessibility feedback
+      description: If relevant, note focus, visible value, spoken feedback, or whether a cancelled gesture still committed.
